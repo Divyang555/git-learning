@@ -7,5 +7,6 @@ public class Main {
         System.out.println("I am learning Git commands.");
 
         System.out.println("Day 2 practical completed.");
+
     }
 }
